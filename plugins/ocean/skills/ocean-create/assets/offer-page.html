@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Promise, for whom]</title>
+<meta name="description" content="[One sentence: what the buyer gets and by when]">
+<style>
+  :root {
+    --paper: #f6f1e7;
+    --ink: #1f1b16;
+    --soft: #6b6257;
+    --accent: #b4491f;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-size: 1.1875rem;
+    line-height: 1.6;
+  }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 12vh 1.5rem 3rem;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 0 0 1.75rem;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 1.1rem; text-wrap: pretty; }
+  .cta {
+    display: inline-block;
+    margin-top: 1.25rem;
+    padding: 0.7rem 1.5rem 0.75rem;
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 600;
+    border: 2px solid var(--ink);
+    /* an uneven outline, so the button looks drawn by hand */
+    border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px;
+    transition: transform 120ms ease, background 120ms ease, color 120ms ease;
+  }
+  .cta:hover, .cta:focus-visible {
+    background: var(--ink);
+    color: var(--paper);
+    transform: rotate(-1deg);
+  }
+  .cta:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .note { margin-top: 0.9rem; font-size: 0.95rem; color: var(--soft); }
+  footer {
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.8125rem;
+    color: var(--soft);
+  }
+  footer a { color: inherit; }
+  @media (prefers-reduced-motion: reduce) { .cta { transition: none; } .cta:hover { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>[The promise, in the buyer's words, for whom]</h1>
+
+  <p>[The problem, the way buyers say it. One or two sentences taken from what they wrote, not from what you think.]</p>
+
+  <p>[What they get, by when, and the price. Example: "You send a photo of your menu. In 48 hours you get it back in English and German, checked line by line by a person. €190, once."]</p>
+
+  <p>[Why you, and the one odd thing. Example: "Before you decide, I will send you the three costliest mistakes on your current menu, free."]</p>
+
+  <a class="cta" href="[payment link or booking link]">[What happens when they click, e.g. "Pay €190 and send your menu"]</a>
+  <p class="note">[One line that removes the biggest worry: refund terms, delivery date, or how to ask a question first.]</p>
+</main>
+<footer>
+  [Your name or business name] · [City, country] · <a href="mailto:[email]">[email]</a>
+</footer>
+</body>
+</html>

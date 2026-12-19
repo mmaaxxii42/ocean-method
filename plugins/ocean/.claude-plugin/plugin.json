@@ -1,0 +1,18 @@
+{
+  "name": "ocean",
+  "version": "0.2.0",
+  "description": "OCEAN: five loops that take one idea from a note to a first sale, or to the driftwood. Observe, Create, Experiment, Ask, Nurture, with a Logbook that records every experiment's cost and result.",
+  "author": {
+    "name": "David Nagy, MMAAXXII"
+  },
+  "homepage": "https://ocean42.co",
+  "keywords": [
+    "ocean",
+    "first sale",
+    "solo business",
+    "founder-led sales",
+    "logbook"
+  ],
+  "repository": "https://github.com/mmaaxxii42/ocean-method",
+  "license": "CC-BY-4.0"
+}
