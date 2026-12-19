@@ -16,6 +16,16 @@ Two editions, set per idea in its Logbook:
 - **builder:** one person, one new idea, one focused week to a first sale.
 - **startup:** a seed-stage B2B company doing founder-led sales, on a monthly rhythm.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install ocean --marketplace mmaaxxii42/ocean-method
+```
+
+In the Claude app, add `dist/ocean.plugin` from the repository as a plugin.
+
 ## Start
 
 Say **"start my OCEAN week"**. Claude sets up an `ocean` folder, writes your definition of success with you, and takes you to Observe. Then name the stage: "run Observe", "shape my offer", "build my prospect list", "today's asks", "my weekly numbers".

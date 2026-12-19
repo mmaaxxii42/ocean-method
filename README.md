@@ -31,9 +31,10 @@ Six rules keep it honest: write the prune rule first, only money counts, build t
 **With Claude Code.** Add the toolkit, then say `start my OCEAN week`:
 
 ```
-/plugin marketplace add mmaaxxii42/ocean-method
-/plugin install ocean@ocean-method
+/plugin install ocean --marketplace mmaaxxii42/ocean-method
 ```
+
+On older versions of Claude Code, use two steps: `/plugin marketplace add mmaaxxii42/ocean-method`, then `/plugin install ocean@ocean-method`.
 
 **With the Claude app.** Download `ocean.plugin` from the [dist folder](dist/) and add it as a plugin in the Claude app. Give Claude a folder to write to, then say "start my OCEAN week".
 
