@@ -1,0 +1,16 @@
+{
+  "name": "ocean-method",
+  "owner": { "name": "MMAAXXII", "url": "https://ocean42.co" },
+  "metadata": { "description": "OCEAN: a free method to start a one-person business with AI and make your first sale." },
+  "plugins": [
+    {
+      "name": "ocean",
+      "source": "./plugins/ocean",
+      "description": "Five loops that take one idea from a note to a first sale, or to the driftwood: Observe, Create, Experiment, Ask, Nurture, with a Logbook that records every experiment's cost and result.",
+      "version": "0.2.0",
+      "homepage": "https://ocean42.co",
+      "license": "CC-BY-4.0",
+      "keywords": ["ocean", "first sale", "solo business", "one-person business", "founder-led sales", "logbook"]
+    }
+  ]
+}
