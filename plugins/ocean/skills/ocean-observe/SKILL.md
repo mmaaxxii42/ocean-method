@@ -1,8 +1,8 @@
 ---
 name: ocean-observe
-description: "This skill should be used when the user says \"run Observe\", \"OCEAN Observe\", \"screen my ideas\", \"is this idea worth my time\", \"find demand for my idea\", \"research this idea the OCEAN way\", or starts day one of an OCEAN week. It is the demand finder: it captures ideas in one line, screens each in ten minutes against the builder's definition of success, then researches the survivors for the problem in buyers' own words, proof that someone already pays for a fix, and a place to reach buyers. For a startup client it finds which segment is in the market right now.\n"
+description: "This skill should be used when the user says \"run Observe\", \"OCEAN Observe\", \"screen my ideas\", \"is this idea worth my time\", \"find demand for my idea\", \"research this idea the OCEAN way\", or starts day one of an OCEAN week. It is the demand finder: it captures ideas in one line, screens each in ten minutes against the builder's definition of success, then researches the survivors for the problem in buyers' own words, proof that someone already pays for a fix, and a place to reach buyers. For a startup client it finds which segment is in the market right now."
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Observe: the demand finder
@@ -37,7 +37,7 @@ Score each line against `ocean/success.md`. Show the result as one table.
 
 Verdict for each: **pass**, **driftwood** (fails a hard criterion or the math), or **parked** with a reopen date (only the timing is wrong). Expect about 1 in 5 to pass. Write the verdict and a one-line reason next to the idea in `ideas.md`.
 
-Do the money math out loud with real numbers. Example: a $12-a-year product needs about 16,700 paying customers to reach a $10,000 floor at 60% kept; a $2,000 deal needs 8 to 9 a month.
+Do the money math out loud with real numbers. Example: a €12-a-year product needs 5,000 paying customers to reach a €3,000 floor at 60% kept; a €2,000 deal needs 2 to 3 a month.
 
 ## 3. Research the ones that passed
 

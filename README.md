@@ -47,6 +47,7 @@ METHOD.md                 the method, in plain words
 plugins/ocean/            the Claude toolkit: six skills, templates, references
 .claude-plugin/           marketplace file, so Claude Code can install it
 dist/ocean.plugin         the same toolkit as one file, for the Claude app
+tools/build.py            checks the toolkit and rebuilds dist/ocean.plugin
 ```
 
 ## Share what happened
@@ -57,7 +58,7 @@ OCEAN gets better with every idea that is tried:
 - **Stopped an idea?** [Share its Driftwood note](../../issues/new?template=driftwood.md): what it taught you.
 - Posting about it? Use **#OCEANmethod**.
 
-Suggestions and fixes are welcome as issues or pull requests.
+Suggestions and fixes are welcome as issues or pull requests. Changed something in `plugins/ocean/`? Run `python3 tools/build.py` before you commit: some reference files ship inside several skills, and it tells you when the copies differ.
 
 ## Licence
 

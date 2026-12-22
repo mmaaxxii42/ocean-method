@@ -1,8 +1,8 @@
 ---
 name: ocean-logbook
-description: "This skill should be used when the user says \"start my OCEAN week\", \"set up OCEAN\", \"open the Logbook\", \"new Logbook for my idea\", \"log this experiment\", \"how much have I spent\", \"weekly OCEAN review\", \"monthly OCEAN review\", \"brief me for the guide call\", \"send this idea to the driftwood\", \"add a line to the shared record\". It keeps the record every other OCEAN loop writes to: the definition of success, one Logbook per idea, every experiment with its cost and result, spending, and the shared record of first sales.\n"
+description: "This skill should be used when the user says \"start my OCEAN week\", \"set up OCEAN\", \"open the Logbook\", \"new Logbook for my idea\", \"log this experiment\", \"how much have I spent\", \"weekly OCEAN review\", \"monthly OCEAN review\", \"brief me for the guide call\", \"send this idea to the driftwood\", \"add a line to the shared record\". It keeps the record every other OCEAN loop writes to: the definition of success, one Logbook per idea, every experiment with its cost and result, spending, and the shared record of first sales."
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # OCEAN Logbook
