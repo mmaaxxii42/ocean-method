@@ -1,8 +1,8 @@
 ---
 name: ocean-create
-description: "This skill should be used when the user says \"run Create\", \"OCEAN Create\", \"shape my offer\", \"make my offer page\", \"set up a way to pay\", \"build the offer, page and checkout kit\", or reaches day two of an OCEAN week. It makes the smallest thing a buyer can say yes to: a three-line offer, one odd thing that opens doors, a one-screen page, a way to pay or commit, and a delivery checklist, inside a fixed hour budget and before anything is automated. For a startup client it makes a small first yes for one segment.\n"
+description: "This skill should be used when the user says \"run Create\", \"OCEAN Create\", \"shape my offer\", \"make my offer page\", \"set up a way to pay\", \"build the offer, page and checkout kit\", or reaches day two of an OCEAN week. It makes the smallest thing a buyer can say yes to: a three-line offer, one odd thing that opens doors, a one-screen page, a way to pay or commit, and a delivery checklist, inside a fixed hour budget and before anything is automated. For a startup client it makes a small first yes for one segment."
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Create: the offer, page and checkout kit

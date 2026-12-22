@@ -1,8 +1,8 @@
 ---
 name: ocean-ask
-description: "This skill should be used when the user says \"run Ask\", \"OCEAN Ask\", \"today's asks\", \"prepare my asks for today\", \"draft my follow-ups\", \"who do I follow up with\", \"set my price ladder\", \"should I raise my price\", \"set up the daily OCEAN job\", or reaches days five and six of an OCEAN week. It turns a first yes into paying customers again and again: a daily number of asks, each with a ready draft, follow-ups on their dates, a price ladder, and the search for one channel or partner that reliably brings buyers.\n"
+description: "This skill should be used when the user says \"run Ask\", \"OCEAN Ask\", \"today's asks\", \"prepare my asks for today\", \"draft my follow-ups\", \"who do I follow up with\", \"set my price ladder\", \"should I raise my price\", \"set up the daily OCEAN job\", or reaches days five and six of an OCEAN week. It turns a first yes into paying customers again and again: a daily number of asks, each with a ready draft, follow-ups on their dates, a price ladder, and the search for one channel or partner that reliably brings buyers."
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Ask: the daily asks, the follow-ups and the price ladder

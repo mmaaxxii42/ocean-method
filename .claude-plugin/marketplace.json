@@ -7,7 +7,7 @@
       "name": "ocean",
       "source": "./plugins/ocean",
       "description": "Five loops that take one idea from a note to a first sale, or to the driftwood: Observe, Create, Experiment, Ask, Nurture, with a Logbook that records every experiment's cost and result.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "homepage": "https://ocean42.co",
       "license": "CC-BY-4.0",
       "keywords": ["ocean", "first sale", "solo business", "one-person business", "founder-led sales", "logbook"]

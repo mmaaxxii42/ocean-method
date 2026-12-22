@@ -1,6 +1,6 @@
 # OCEAN toolkit for Claude
 
-Six skills that run the [OCEAN method](../../METHOD.md) with Claude: **Observe, Create, Experiment, Ask, Nurture**, plus a Logbook. Version 0.2.0.
+Six skills that run the [OCEAN method](../../METHOD.md) with Claude: **Observe, Create, Experiment, Ask, Nurture**, plus a Logbook. Version 0.2.1.
 
 | Skill | Stage | What it does |
 | --- | --- | --- |
