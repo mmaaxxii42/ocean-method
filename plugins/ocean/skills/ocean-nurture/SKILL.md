@@ -1,8 +1,8 @@
 ---
 name: ocean-nurture
-description: "This skill should be used when the user says \"run Nurture\", \"OCEAN Nurture\", \"my weekly numbers\", \"Friday numbers\", \"set up referral links\", \"collect testimonials\", \"what can I hand off to an agent\", \"should I keep this idea\", or reaches day seven of an OCEAN week. It counts the week, collects testimonials with permission, sets up a simple referral mechanism, hands repeat work to agents one task at a time, and applies the prune rules that decide whether the idea is kept, sold or sent to the driftwood.\n"
+description: "This skill should be used when the user says \"run Nurture\", \"OCEAN Nurture\", \"my weekly numbers\", \"Friday numbers\", \"set up referral links\", \"collect testimonials\", \"what can I hand off to an agent\", \"should I keep this idea\", or reaches day seven of an OCEAN week. It counts the week, collects testimonials with permission, sets up a simple referral mechanism, hands repeat work to agents one task at a time, and applies the prune rules that decide whether the idea is kept, sold or sent to the driftwood."
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Nurture: referral links, testimonials and the weekly numbers
@@ -65,7 +65,7 @@ Healthy looks like: income growing month on month, customers who would be very d
 
 ## 6. The decision
 
-With the guide, on the last call of the week, decide one of three and write it in the Logbook with the reason:
+On the last day of the week, with the guide if there is one, decide one of three and write it in the Logbook with the reason:
 
 - **Keep:** set the weekly number, the next prune date and the one next action. Replace the daily job with a weekly review if asking has moved to a channel.
 - **Sell:** when it would do better in someone else's hands. Note what a buyer would need to see.
