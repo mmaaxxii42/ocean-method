@@ -2,7 +2,7 @@
 name: ocean-experiment
 description: "This skill should be used when the user says \"run Experiment\", \"OCEAN Experiment\", \"build my prospect list\", \"make proof pages\", \"who should I contact first\", \"did my experiment pass\", or reaches days three and four of an OCEAN week. It puts the offer in front of real buyers: a prospect list where every row has a reason, a personal proof page for each prospect, first-contact drafts the builder sends by hand, a spend cap, and a prune rule judged on its date."
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Experiment: the prospect list and the proof page
