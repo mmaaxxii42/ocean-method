@@ -2,7 +2,7 @@
 name: ocean-nurture
 description: "This skill should be used when the user says \"run Nurture\", \"OCEAN Nurture\", \"my weekly numbers\", \"Friday numbers\", \"set up referral links\", \"collect testimonials\", \"what can I hand off to an agent\", \"should I keep this idea\", or reaches day seven of an OCEAN week. It counts the week, collects testimonials with permission, sets up a simple referral mechanism, hands repeat work to agents one task at a time, and applies the prune rules that decide whether the idea is kept, sold or sent to the driftwood."
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Nurture: referral links, testimonials and the weekly numbers
